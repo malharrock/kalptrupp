@@ -1,0 +1,9 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+#HttpOnly_.kalpataru.com	TRUE	/	TRUE	1798012615	ci_session	voqsvo8ov8ng56enknbgk1eer87rcdce
+#HttpOnly_.bzrcdn.openai.com	TRUE	/	TRUE	1798007217	__cf_bm	.k6G1sleCQ2PziWJ3vToF.YcK3h6.KYTvkh2uer4pzM-1798005417.392763-1.0.1.1-kFnGVOooAjdkPfKLOO8PGHQlAKge.2EtE0.Q60u1XMQ7osuP0BJyDXTi.MVgr5H3dz5VvXvksw3mC_OhU3l4U.KNumNHgdpe7AkaiPLYdrqkvxd9UpI.4eT5u6S3mqT5
+#HttpOnly_.bzrcdn.openai.com	TRUE	/	TRUE	0	_cfuvid	DFSv0jJHA7LRE1ZsOyWTSWNOy3NRKG3nnSzXKKu6pIs-1798005417.392763-1.0.1.1-yDfy5qWbLcyj0XFc7CEIAWk0uQn03A0mNU2.ikvnElg
+www.kalpataru.com	FALSE	/	FALSE	1798610291	AWSALBTG	gd+NlyGCyKAtO+XakPJydowvxhdATImDb8logZCUmNd7rHomD66jjPpxv5cODtku+SamUbcoBWEjIdqsThKW/z7TsGzGhVuMFyhXOslQ1HpWN9zOb17/l/1nJ0wH2wrTjnoUh54tnwXtyMnDJKTEMo1dmAqzTCS4dem8dEqXnfNXFDZN+/s=
+www.kalpataru.com	FALSE	/	TRUE	1798610291	AWSALBTGCORS	gd+NlyGCyKAtO+XakPJydowvxhdATImDb8logZCUmNd7rHomD66jjPpxv5cODtku+SamUbcoBWEjIdqsThKW/z7TsGzGhVuMFyhXOslQ1HpWN9zOb17/l/1nJ0wH2wrTjnoUh54tnwXtyMnDJKTEMo1dmAqzTCS4dem8dEqXnfNXFDZN+/s=
+www.kalpataru.com	FALSE	/	FALSE	1798610291	AWSALB	0/58fFP679c97Buo+/4Ajo8qnQJMqHX0vOqo2gKVLQoqgFt45DiwmP9vANwhDqxoyseIutnYFjlJy97Wn+GL/CBCLVeggS0QClwCvdTq23E8gjrPSKrIPzr3OHyt
+www.kalpataru.com	FALSE	/	TRUE	1798610291	AWSALBCORS	0/58fFP679c97Buo+/4Ajo8qnQJMqHX0vOqo2gKVLQoqgFt45DiwmP9vANwhDqxoyseIutnYFjlJy97Wn+GL/CBCLVeggS0QClwCvdTq23E8gjrPSKrIPzr3OHyt
